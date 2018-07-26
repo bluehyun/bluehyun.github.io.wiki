@@ -55,9 +55,9 @@
     * ###### [[GET /lol/match/v3/matches/{matchId}/by-tournament-code/{tournamentCode}|-]]
 <br>
 
-07. spectator-v3Development API Key
-    * ###### GET /lol/spectator/v3/active-games/by-summoner/{summonerId}
-    * ###### GET /lol/spectator/v3/featured-games
+07. [[spectator-v3Development API Key|-]]
+    * ###### [[GET /lol/spectator/v3/active-games/by-summoner/{summonerId}|-]]
+    * ###### [[GET /lol/spectator/v3/featured-games|-]]
 <br>
 
 08. [[summoner-v3Development API Key|-]]
