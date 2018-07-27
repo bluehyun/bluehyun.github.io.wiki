@@ -1,7 +1,7 @@
 [[HOME|Home]]
 <br>
 
-01. [[champion-mastery-v3|-]]
+01. [[champion-mastery-v3|champion-mastery-v3]]
     * [[GET /lol/champion-mastery/v3/champion-masteries/by-summoner/{summonerId}|-]]
     * [[GET /lol/champion-mastery/v3/champion-masteries/by-summoner/{summonerId}/by-champion/{championId}|-]]
     * [[GET /lol/champion-mastery/v3/scores/by-summoner/{summonerId}|-]]
