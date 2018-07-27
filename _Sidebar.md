@@ -1,25 +1,25 @@
 [[HOME|Home_LoL_Api_Architecture]]
 <br>
 
-01. [[champion-mastery-v3Development API Key|-]]
+01. [[champion-mastery-v3|-]]
     * [[GET /lol/champion-mastery/v3/champion-masteries/by-summoner/{summonerId}|-]]
     * [[GET /lol/champion-mastery/v3/champion-masteries/by-summoner/{summonerId}/by-champion/{championId}|-]]
     * [[GET /lol/champion-mastery/v3/scores/by-summoner/{summonerId}|-]]
 <br>
 
-02. [[champion-v3Development API Key|-]]
+02. [[champion-v3|-]]
     * [[GET /lol/platform/v3/champions|-]]
     * [[GET /lol/platform/v3/champions/{id}|-]]
 <br>
 
-03. [[league-v3Development API Key|-]]
+03. [[league-v3|-]]
     * [[GET /lol/league/v3/challengerleagues/by-queue/{queue}|-]]
     * [[GET /lol/league/v3/leagues/{leagueId}|-]]
     * [[GET /lol/league/v3/masterleagues/by-queue/{queue}|-]]
     * [[GET /lol/league/v3/positions/by-summoner/{summonerId}|-]]
 <br>
 
-04. [[lol-static-data-v3Development API Key|-]]
+04. [[lol-static-data-v3|-]]
     * [[GET /lol/static-data/v3/champions|-]]
     * [[GET /lol/static-data/v3/champions/{id}|-]]
     * [[GET /lol/static-data/v3/items|-]]
@@ -43,11 +43,11 @@
     * [[GET /lol/static-data/v3/versions|-]]
 <br>
 
-05. lol-status-v3Development API Key
+05. [[lol-status-v3]]
     * [[GET /lol/status/v3/shard-data|-]]
 <br>
 
-06. [[match-v3Development API Key|-]]
+06. [[match-v3|-]]
     * [[GET /lol/match/v3/matches/{matchId}|-]]
     * [[GET /lol/match/v3/matchlists/by-account/{accountId}|-]]
     * [[GET /lol/match/v3/timelines/by-match/{matchId}|-]]
@@ -55,29 +55,29 @@
     * [[GET /lol/match/v3/matches/{matchId}/by-tournament-code/{tournamentCode}|-]]
 <br>
 
-07. [[spectator-v3Development API Key|-]]
+07. [[spectator-v3|-]]
     * [[GET /lol/spectator/v3/active-games/by-summoner/{summonerId}|-]]
     * [[GET /lol/spectator/v3/featured-games|-]]
 <br>
 
-08. [[summoner-v3Development API Key|-]]
+08. [[summoner-v3|-]]
     * [[GET /lol/summoner/v3/summoners/by-account/{accountId}|-]]
     * [[GET /lol/summoner/v3/summoners/by-name/{summonerName}|-]]
     * [[GET /lol/summoner/v3/summoners/{summonerId}|-]]
 <br>
 
-09. [[third-party-code-v3Development API Key|-]]
+09. [[third-party-code-v3|-]]
     * [[GET /lol/platform/v3/third-party-code/by-summoner/{summonerId}|-]]
 <br>
 
-10. [[tournament-stub-v3Development API Key|-]]
+10. [[tournament-stub-v3|-]]
     * [[POST /lol/tournament-stub/v3/codes|-]]
     * [[GET /lol/tournament-stub/v3/lobby-events/by-code/{tournamentCode}|-]]
     * [[POST /lol/tournament-stub/v3/providers|-]]
     * [[POST /lol/tournament-stub/v3/tournaments|-]]
 <br>
 
-11. [[tournament-v3Tournaments API|-]]
+11. [[tournament-v3|-]]
     * [[POST /lol/tournament/v3/codes|-]]
     * [[PUT /lol/tournament/v3/codes/{tournamentCode}|-]]
     * [[GET /lol/tournament/v3/codes/{tournamentCode}|-]]
