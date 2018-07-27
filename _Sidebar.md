@@ -1,4 +1,4 @@
-[[HOME|Home_LoL_Api_Architecture]]
+[[HOME|Home]]
 <br>
 
 01. [[champion-mastery-v3|-]]
