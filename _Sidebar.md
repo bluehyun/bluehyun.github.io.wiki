@@ -3,7 +3,7 @@
 
 01. [[champion-mastery|1. champion mastery v3]]
     * [[champion-masteries/by-summoner/{summonerId}|1 .1. lol champion mastery v3 champion masteries by summoner {summonerId}]]
-    * [[GET /lol/champion-mastery/v3/champion-masteries/by-summoner/{summonerId}/by-champion/{championId}|-]]
+    * [[champion-masteries/by-summoner/{summonerId}/by-champion/{championId}|1.2. lol champion mastery v3 champion masteries by summoner {summonerId} by champion {championId}]]
     * [[GET /lol/champion-mastery/v3/scores/by-summoner/{summonerId}|-]]
 <br>
 
