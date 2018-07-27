@@ -1,8 +1,9 @@
+```
 Response Classes
-
 Return value: List[ChampionMasteryDTO]
+```
 
-ChampionMasteryDTO - This object contains single Champion Mastery information for player and champion combination.
+> ChampionMasteryDTO - This object contains single Champion Mastery information for player and champion combination.
 
 | Name                         | Data Type | Description                                                  |      |
 | ---------------------------- | --------- | ------------------------------------------------------------ | ---- |
