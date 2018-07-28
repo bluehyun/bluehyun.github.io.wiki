@@ -2,17 +2,20 @@
 <br>
 
 [[1. |1. champion mastery v3]]
+
     * [[1.1. |1.1. lol champion mastery v3 champion masteries by summoner {summonerId}]]
     * [[1.2. |1.2. lol champion mastery v3 champion masteries by summoner {summonerId} by champion {championId}]]
     * [[1.3. |1.3. lol champion mastery v3 scores by summoner {summonerId}]]
 <br>
 
 [[2. |2. champion v3]]
+
     * [[2.1. |2.1. lol platform v3 champions]]
     * [[2.2. |2.2. lol platform v3 champions {id}]]
 <br>
 
 [[3. |3. league v3]]
+
     * [[3.1. |3.1. lol league v3 challengerleagues by queue {queue}]]
     * [[3.2. |-]]
     * [[3.3. |-]]
