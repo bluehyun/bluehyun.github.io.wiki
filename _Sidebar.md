@@ -12,11 +12,11 @@
     * [[2.2. |2.2. lol platform v3 champions {id}]]
 <br>
 
-03. [[league-v3|-]]
-    * [[GET /lol/league/v3/challengerleagues/by-queue/{queue}|-]]
-    * [[GET /lol/league/v3/leagues/{leagueId}|-]]
-    * [[GET /lol/league/v3/masterleagues/by-queue/{queue}|-]]
-    * [[GET /lol/league/v3/positions/by-summoner/{summonerId}|-]]
+03. [[3. |3. league v3]]
+    * [[3.1. |-]]
+    * [[3.2. |-]]
+    * [[3.3. |-]]
+    * [[3.4. |-]]
 <br>
 
 04. [[lol-static-data-v3|-]]
