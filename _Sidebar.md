@@ -9,7 +9,7 @@
 
 02. [[2. |2. champion v3]]
     * [[2.1. |2.1. lol platform v3 champions]]
-    * [[2.2. |-]]
+    * [[2.2. |2.2. lol platform v3 champions {id}]]
 <br>
 
 03. [[league-v3|-]]
