@@ -4,7 +4,7 @@
 01. [[1. |1. champion mastery v3]]
     * [[1.1. |1 .1. lol champion mastery v3 champion masteries by summoner {summonerId}]]
     * [[1.2. |1.2.  lol champion mastery v3 champion masteries by summoner {summonerId} by champion {championId}]]
-    * [[1.3. |-]]
+    * [[1.3. |1.3. lol champion mastery v3 scores by summoner {summonerId}]]
 <br>
 
 02. [[champion-v3|-]]
