@@ -7,9 +7,9 @@
     * [[1.3. |1.3. lol champion mastery v3 scores by summoner {summonerId}]]
 <br>
 
-02. [[champion-v3|-]]
-    * [[GET /lol/platform/v3/champions|-]]
-    * [[GET /lol/platform/v3/champions/{id}|-]]
+02. [[2. |2. champion v3]]
+    * [[2.1. |-]]
+    * [[2.2. |-]]
 <br>
 
 03. [[league-v3|-]]
