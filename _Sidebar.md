@@ -14,7 +14,7 @@
 
 03. [[league v3|3. league v3]]
     * [[3.1. challengerleagues by queue {queue}|3.1. lol league v3 challengerleagues by queue {queue}]]
-    * [[3.2. 3.2. leagues {leagueId}|3.2. leagues {leagueId}]]
+    * [[3.2. leagues {leagueId}|3.2. lol league v3 leagues {leagueId}]]
     * [[3.3. |-]]
     * [[3.4. |-]]
 <br>
