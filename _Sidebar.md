@@ -16,7 +16,7 @@
     * [[3.1. challengerleagues by queue {queue}|3.1. lol league v3 challengerleagues by queue {queue}]]
     * [[3.2. leagues {leagueId}|3.2. lol league v3 leagues {leagueId}]]
     * [[3.3. masterleagues by queue {queue}|3.3. lol league v3 masterleagues by queue {queue}]]
-    * [[3.4. |-]]
+    * [[3.4. positions by summoner {summonerId}|3.4. lol league v3 positions by summoner {summonerId}]]
 <br>
 
 04. [[lol-static-data-v3|-]]
